@@ -9,3 +9,4 @@
     - [Adding a restore point and Disk allocation](./Ubuntu_installation/setup_restore.md)
     - [Ubuntu booting Setup](./Ubuntu_installation/grub.md)
     - [Booting](./Ubuntu_installation/bootingsetup.md)
+    - [Ubuntu Setup](./Ubuntu_installation/ubuntu.md)

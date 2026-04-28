@@ -34,5 +34,3 @@ Debian Bookworm
 
 So we are going to use ROS2 under **Linux (Ubuntu)** OS, as it is more stable and supportive for ROS2.
 
----
-For Ubuntu setup instruction use click this [Link](./download_instruct.md)
