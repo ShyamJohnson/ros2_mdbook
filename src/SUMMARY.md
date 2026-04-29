@@ -11,5 +11,4 @@
     - [Booting](./Ubuntu_installation/bootingsetup.md)
     - [Ubuntu Setup](./Ubuntu_installation/ubuntu.md)
 
-- [Ros 2 Setup Guide](./ros_setup/vs.md)
- 
+- [ROS 2 Setup Guide](./ros_setup/vs.md)
